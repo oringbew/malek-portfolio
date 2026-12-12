@@ -6,7 +6,10 @@ A refactored, responsive static portfolio.
 
 Extract the ZIP, open the `malek-portfolio` folder, and open `index.html` in a modern browser. For a local server on Windows, open a terminal in that folder and run `py -m http.server 8000`, then visit `http://localhost:8000`.
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> 5617842 (Update portfolio)
 
 ## Files
 
@@ -35,4 +38,7 @@ Extract the ZIP, open the `malek-portfolio` folder, and open `index.html` in a m
 - Removed the precise residential-area and birth-year references from the public About section.
 
 Before publishing publicly, review the certificate and email screenshots for personal email addresses, student identifiers, QR codes or other information you do not intend to share.
+<<<<<<< HEAD
 >>>>>>> 5075f11 (Update portfolio)
+=======
+>>>>>>> 5617842 (Update portfolio)
