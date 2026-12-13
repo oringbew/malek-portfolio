@@ -371,3 +371,42 @@ html[dir="rtl"] .te:hover { transform: translateX(-4px); }
   a { color: #111; }
   footer { padding: 12pt 0; }
 }
+
+
+/* Footer repository link */
+footer .footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+.repo-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 18px;
+  border: 1px solid var(--hero);
+  border-radius: 999px;
+  background: var(--hero);
+  color: var(--hero-ink);
+  font: 700 .95rem "Bricolage Grotesque", "Cairo", sans-serif;
+  text-decoration: none;
+  transition: transform .15s, box-shadow .15s, background .15s, color .15s;
+}
+.repo-link:hover {
+  transform: translateY(-2px);
+  background: var(--hero-gold);
+  border-color: var(--hero-gold);
+  color: #12263a;
+  box-shadow: 0 8px 18px -10px rgba(0, 0, 0, .5);
+}
+.repo-link svg { flex: 0 0 auto; }
+@media (max-width: 520px) {
+  footer .footer-content { align-items: flex-start; flex-direction: column; }
+}
+@media print {
+  .repo-link { display: none !important; }
+}
