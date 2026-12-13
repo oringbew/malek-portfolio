@@ -410,3 +410,56 @@ footer .footer-content {
 @media print {
   .repo-link { display: none !important; }
 }
+
+
+/* Reference contact card */
+footer .footer-reference {
+  margin: 24px 0 0;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--gold);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+}
+footer .footer-reference h2 {
+  display: block;
+  margin: 0 0 10px;
+  padding: 0 0 8px;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.25rem;
+  letter-spacing: 0;
+}
+footer .footer-reference h2::before {
+  display: none;
+}
+footer .footer-reference p {
+  margin: 6px 0;
+}
+footer .footer-reference .reference-name {
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+footer .footer-reference .reference-contact {
+  margin-top: 12px;
+  font-family: "Bricolage Grotesque", "Cairo", sans-serif;
+}
+footer .footer-reference a {
+  color: var(--sea);
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+footer .footer-reference a:hover {
+  text-decoration-thickness: 2px;
+}
+@media print {
+  footer .footer-reference {
+    border: 1px solid #999;
+    border-top: 2px solid #555;
+    background: #fff;
+    color: #111;
+    break-inside: avoid;
+  }
+  footer .footer-reference a { color: #111; }
+}
